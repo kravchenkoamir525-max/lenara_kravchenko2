@@ -1,0 +1,1424 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lenara Wellness | Психолог</title>
+
+    <meta name="description"
+        content="Психолог Ленара. Онлайн-консультации. Помощь при тревожности, депрессии, эмоциональном выгорании, кризисах и самооценке.">
+
+    <link rel="icon" href="assets/favicon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= ICONS ================= -->
+
+    <svg style="display:none" aria-hidden="true">
+        <defs>
+            <symbol id="icon-sun" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"></path>
+            </symbol>
+            <symbol id="icon-moon" viewBox="0 0 24 24">
+                <path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path>
+            </symbol>
+            <symbol id="icon-globe" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M3 12h18M12 3c2.5 2.5 3.8 5.8 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.8-3.8-9S9.5 5.5 12 3z"></path>
+            </symbol>
+            <symbol id="icon-chevron-down" viewBox="0 0 24 24">
+                <polyline points="6 9 12 15 18 9"></polyline>
+            </symbol>
+            <symbol id="icon-check" viewBox="0 0 24 24">
+                <polyline points="5 13 10 18 19 7"></polyline>
+            </symbol>
+            <symbol id="icon-alert" viewBox="0 0 24 24">
+                <path d="M12 4 21 20H3z"></path>
+                <line x1="12" y1="10" x2="12" y2="15"></line>
+                <circle cx="12" cy="17.5" r=".6" fill="currentColor" stroke="none"></circle>
+            </symbol>
+            <symbol id="icon-leaf" viewBox="0 0 24 24">
+                <path d="M6 20C4 13 8 5 20 4c1 10-6 15-14 16z"></path>
+                <path d="M7 19c3-4 6-7 12-13"></path>
+            </symbol>
+            <symbol id="icon-heart" viewBox="0 0 24 24">
+                <path d="M12 20s-7.5-4.7-9.5-9.4C1.2 7 3 3.5 6.5 3.5c2 0 3.5 1.1 4.4 2.6.9-1.5 2.4-2.6 4.4-2.6 3.5 0 5.3 3.5 4 7.1C19.5 15.3 12 20 12 20z"></path>
+            </symbol>
+            <symbol id="icon-shield" viewBox="0 0 24 24">
+                <path d="M12 3l7 3v6c0 5-3.5 8-7 9-3.5-1-7-4-7-9V6z"></path>
+                <rect x="9.3" y="11" width="5.4" height="4.2" rx="1"></rect>
+                <path d="M10.4 11V9.6a1.6 1.6 0 0 1 3.2 0V11"></path>
+            </symbol>
+            <symbol id="icon-message" viewBox="0 0 24 24">
+                <path d="M4 5h16v10H10l-4 3.5V15H4z"></path>
+            </symbol>
+            <symbol id="icon-brain" viewBox="0 0 24 24">
+                <path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5h1a3 3 0 0 0 3-3V7a3 3 0 0 0-1-3z"></path>
+                <path d="M15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5h-1a3 3 0 0 1-3-3V7a3 3 0 0 1 1-3z"></path>
+            </symbol>
+            <symbol id="icon-cloud-rain" viewBox="0 0 24 24">
+                <path d="M7 15a4.5 4.5 0 0 1 .3-9 5.5 5.5 0 0 1 10.6 1.6A4 4 0 0 1 17 15H7z"></path>
+                <line x1="8" y1="18" x2="8" y2="20"></line>
+                <line x1="12" y1="18" x2="12" y2="21"></line>
+                <line x1="16" y1="18" x2="16" y2="20"></line>
+            </symbol>
+            <symbol id="icon-flame" viewBox="0 0 24 24">
+                <path d="M12 2c1 3-2 4-2 7a2 2 0 0 0 4 0c0-1 .5-1.5 1-2 1 2 2 4 2 6.5A6.5 6.5 0 0 1 5 13.5C5 8 9 6 12 2z"></path>
+            </symbol>
+            <symbol id="icon-sprout" viewBox="0 0 24 24">
+                <path d="M12 21v-8"></path>
+                <path d="M12 13c0-4-3-6-7-6 0 4 3 7 7 6z"></path>
+                <path d="M12 13c0-5 3-7 7-7 0 4.5-3 7.5-7 7z"></path>
+            </symbol>
+            <symbol id="icon-path" viewBox="0 0 24 24">
+                <path d="M4 19c4-1 4-6 8-6s4 5 8 6"></path>
+                <circle cx="4" cy="19" r="1.3" fill="currentColor" stroke="none"></circle>
+                <circle cx="12" cy="13" r="1.3" fill="currentColor" stroke="none"></circle>
+                <circle cx="20" cy="19" r="1.3" fill="currentColor" stroke="none"></circle>
+            </symbol>
+            <symbol id="icon-pulse" viewBox="0 0 24 24">
+                <path d="M12 20s-7-4.4-9.3-9C1.3 8 2 4.8 5 3.8c2-.7 3.7.2 4.8 1.7C10.9 4 12.6 3.1 14.6 3.8c3 1 3.7 4.2 2.3 7.2C14.6 15.6 12 20 12 20z"></path>
+                <polyline points="4 12 8 12 9.5 9 11 15 12.5 11 14 12 20 12"></polyline>
+            </symbol>
+            <symbol id="icon-send" viewBox="0 0 24 24">
+                <path d="M22 3 11 14"></path>
+                <path d="M22 3 15 21l-4-7-7-4z"></path>
+            </symbol>
+            <symbol id="icon-phone" viewBox="0 0 24 24">
+                <path d="M7 3h3l1.5 4-2 1.5a12 12 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2 2C10.5 20 4 13.5 4 6a2 2 0 0 1 2-2z"></path>
+            </symbol>
+            <symbol id="icon-mail" viewBox="0 0 24 24">
+                <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                <path d="M3 7l9 6 9-6"></path>
+            </symbol>
+            <symbol id="icon-arrow-up" viewBox="0 0 24 24">
+                <line x1="12" y1="19" x2="12" y2="5"></line>
+                <polyline points="6 11 12 5 18 11"></polyline>
+            </symbol>
+            <symbol id="icon-star" viewBox="0 0 24 24">
+                <path fill="currentColor" stroke="none" d="M12 2.5l2.9 6 6.6.6-5 4.4 1.5 6.5L12 16.8 6 20l1.5-6.5-5-4.4 6.6-.6z"></path>
+            </symbol>
+            <symbol id="icon-mood-calm" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M8 10h.01M16 10h.01"></path>
+                <path d="M8 14.5c1.2 1.2 2.6 1.8 4 1.8s2.8-.6 4-1.8"></path>
+            </symbol>
+            <symbol id="icon-mood-anxious" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M6.5 8.6c.8-.6 1.8-.6 2.6 0M14.9 8.6c.8-.6 1.8-.6 2.6 0"></path>
+                <path d="M8 10.3h.01M16 10.3h.01"></path>
+                <path d="M8 16.3c1-1.1 2.5-1.6 4-1.6s3 .5 4 1.6"></path>
+            </symbol>
+            <symbol id="icon-mood-tired" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M7 10.5c.6-.6 1.4-.6 2 0M15 10.5c.6-.6 1.4-.6 2 0"></path>
+                <path d="M9 15.5h6"></path>
+            </symbol>
+            <symbol id="icon-mood-sad" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M8 10h.01M16 10h.01"></path>
+                <path d="M8 17c1-1.2 2.5-1.8 4-1.8s3 .6 4 1.8"></path>
+            </symbol>
+            <symbol id="icon-mood-angry" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M7.5 9l2.3 1M16.5 9l-2.3 1"></path>
+                <path d="M8 10.6h.01M16 10.6h.01"></path>
+                <path d="M8.5 16.3c1-1 2.3-1.5 3.5-1.5s2.5.5 3.5 1.5"></path>
+            </symbol>
+        </defs>
+    </svg>
+
+    <!-- ================= HEADER ================= -->
+
+    <header id="header">
+
+        <div class="container header-container">
+
+            <a href="#" class="logo">
+                Lenara
+                <span>Wellness</span>
+            </a>
+
+            <nav>
+
+                <a data-lang="menu_about" href="#about">
+                    Обо мне
+                </a>
+
+                <a data-lang="menu_services" href="#services">
+                    Направления
+                </a>
+
+                <a data-lang="menu_test" href="#test">
+                    Тест
+                </a>
+
+                <a data-lang="menu_reviews" href="#reviews">
+                    Отзывы
+                </a>
+
+                <a data-lang="menu_contact" href="#contact">
+                    Контакты
+                </a>
+
+            </nav>
+
+            <div class="header-right">
+
+                <div class="lang-switcher" id="langSwitcher">
+
+                    <button type="button" class="lang-current" id="langCurrent" aria-haspopup="listbox" aria-expanded="false">
+                        <svg class="svg-icon"><use href="#icon-globe"></use></svg>
+                        <span id="langCurrentLabel">RU</span>
+                        <svg class="svg-icon chevron"><use href="#icon-chevron-down"></use></svg>
+                    </button>
+
+                    <ul class="lang-menu" id="langMenu" role="listbox">
+                        <li role="option" data-value="ru">Русский</li>
+                        <li role="option" data-value="en">English</li>
+                        <li role="option" data-value="uz">O'zbekcha</li>
+                    </ul>
+
+                </div>
+
+                <button id="theme-toggle" aria-label="Переключить тему">
+                    <svg class="svg-icon icon-moon"><use href="#icon-moon"></use></svg>
+                    <svg class="svg-icon icon-sun"><use href="#icon-sun"></use></svg>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="overlay"></div>
+
+        <div class="container hero-content">
+
+            <span class="subtitle"
+                data-lang="hero_subtitle">
+
+                Онлайн консультации
+
+            </span>
+
+            <h1
+                data-lang="hero_title">
+
+                Помогаю вернуть внутреннее спокойствие
+                и уверенность в себе
+
+            </h1>
+
+            <p
+                data-lang="hero_text">
+
+                Работаю с тревожностью,
+                стрессом,
+                депрессией,
+                эмоциональным выгоранием,
+                кризисами
+                и самооценкой.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#contact"
+                    class="btn"
+                    data-lang="hero_btn">
+
+                    Записаться
+
+                </a>
+
+                <a href="#about"
+                    class="btn btn-outline"
+                    data-lang="hero_btn2">
+
+                    Подробнее
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section
+        class="about"
+        id="about">
+
+        <div class="container">
+
+            <div class="about-grid">
+
+                <div class="about-image">
+
+                    <img src="./assets/photo_2026-07-06_17-49-45.jpg"
+                        alt="Lenara">
+
+                </div>
+
+                <div class="about-content">
+
+                    <span class="section-subtitle" data-lang="about_subtitle">
+
+                        Обо мне
+
+                    </span>
+
+                    <h2 data-lang="about_title">
+
+                        Ленара
+
+                    </h2>
+
+                    <p data-lang="about_hello">
+
+                        Здравствуйте!
+
+                    </p>
+
+                    <p data-lang="about_text1">
+
+                        Я практикующий психолог.
+
+                        Помогаю людям справляться
+                        с эмоциональными трудностями,
+                        тревожностью,
+                        стрессом,
+                        депрессивными состояниями
+                        и жизненными кризисами.
+
+                    </p>
+
+                    <p data-lang="about_text2">
+
+                        Для меня важно создать
+                        безопасное пространство,
+                        где человек сможет
+                        открыто говорить о своих чувствах
+                        без осуждения.
+
+                    </p>
+
+                    <p data-lang="about_text3">
+
+                        Каждая консультация —
+                        это индивидуальный подход,
+                        уважение,
+                        поддержка
+                        и совместный поиск решения.
+
+                    </p>
+
+                    <a
+                        href="#contact"
+                        class="btn"
+                        data-lang="about_btn">
+
+                        Записаться на консультацию
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= STATISTICS ================= -->
+
+    <section class="statistics">
+
+        <div class="container">
+
+            <div class="stats">
+
+                <div class="stat">
+
+                    <h3 data-lang="stat1_title">
+
+                        100+
+
+                    </h3>
+
+                    <p data-lang="stat1_text">
+
+                        Консультаций
+
+                    </p>
+
+                </div>
+
+                <div class="stat">
+
+                    <h3 data-lang="stat2_title">
+
+                        Онлайн
+
+                    </h3>
+
+                    <p data-lang="stat2_text">
+
+                        По всему миру
+
+                    </p>
+
+                </div>
+
+                <div class="stat">
+
+                    <h3 data-lang="stat3_title">
+
+                        Индивидуально
+
+                    </h3>
+
+                    <p data-lang="stat3_text">
+
+                        Каждому клиенту
+
+                    </p>
+
+                </div>
+
+                <div class="stat">
+
+                    <h3 data-lang="stat4_title">
+
+                        Конфиденциально
+
+                    </h3>
+
+                    <p data-lang="stat4_text">
+
+                        100%
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= ADVANTAGES ================= -->
+
+    <section class="advantages">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2 data-lang="advantages_subtitle">
+
+                    Почему выбирают меня
+
+                </h2>
+
+                <p data-lang="advantages_text">
+
+                    Каждая консультация проходит
+                    в атмосфере уважения,
+                    принятия
+                    и доверия.
+
+                </p>
+
+            </div>
+
+            <div class="advantages-grid">
+
+                <div class="advantage-card">
+
+                    <div class="icon">
+
+                        <svg class="svg-icon"><use href="#icon-heart"></use></svg>
+
+                    </div>
+
+                    <h3 data-lang="adv1_title">
+
+                        Поддержка
+
+                    </h3>
+
+                    <p data-lang="adv1_text">
+
+                        Без критики
+                        и давления.
+
+                    </p>
+
+                </div>
+
+                <div class="advantage-card">
+
+                    <div class="icon">
+
+                        <svg class="svg-icon"><use href="#icon-leaf"></use></svg>
+
+                    </div>
+
+                    <h3 data-lang="adv2_title">
+
+                        Индивидуальный подход
+
+                    </h3>
+
+                    <p data-lang="adv2_text">
+
+                        Каждая ситуация
+                        уникальна.
+
+                    </p>
+
+                </div>
+
+                <div class="advantage-card">
+
+                    <div class="icon">
+
+                        <svg class="svg-icon"><use href="#icon-shield"></use></svg>
+
+                    </div>
+
+                    <h3 data-lang="adv3_title">
+
+                        Конфиденциальность
+
+                    </h3>
+
+                    <p data-lang="adv3_text">
+
+                        Всё сказанное
+                        остаётся между нами.
+
+                    </p>
+
+                </div>
+
+                <div class="advantage-card">
+
+                    <div class="icon">
+
+                        <svg class="svg-icon"><use href="#icon-message"></use></svg>
+
+                    </div>
+
+                    <h3 data-lang="adv4_title">
+
+                        Комфорт
+
+                    </h3>
+
+                    <p data-lang="adv4_text">
+
+                        Онлайн-консультации
+                        из любой точки мира.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+        <!-- ================= SERVICES ================= -->
+
+    <section class="services" id="services">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span class="section-subtitle" data-lang="services_subtitle">
+                    Направления работы
+                </span>
+
+                <h2 data-lang="services_title">
+                    С чем я помогаю
+                </h2>
+
+                <p data-lang="services_text">
+                    Вместе мы найдем причины эмоционального дискомфорта
+                    и выстроим путь к внутреннему спокойствию.
+                </p>
+
+            </div>
+
+            <div class="services-grid">
+
+                <div class="service-card">
+
+                    <div class="service-icon"><svg class="svg-icon"><use href="#icon-brain"></use></svg></div>
+
+                    <h3 data-lang="service1_title">Тревожность</h3>
+
+                    <p data-lang="service1_text">
+                        Работа с постоянным беспокойством,
+                        внутренним напряжением,
+                        страхами и навязчивыми мыслями.
+                    </p>
+
+                </div>
+
+                <div class="service-card">
+
+                    <div class="service-icon"><svg class="svg-icon"><use href="#icon-cloud-rain"></use></svg></div>
+
+                    <h3 data-lang="service2_title">Депрессия</h3>
+
+                    <p data-lang="service2_text">
+                        Поддержка при утрате интереса к жизни,
+                        эмоциональной усталости
+                        и ощущении безысходности.
+                    </p>
+
+                </div>
+
+                <div class="service-card">
+
+                    <div class="service-icon"><svg class="svg-icon"><use href="#icon-flame"></use></svg></div>
+
+                    <h3 data-lang="service3_title">Эмоциональное выгорание</h3>
+
+                    <p data-lang="service3_text">
+                        Помощь в восстановлении энергии,
+                        мотивации
+                        и эмоционального баланса.
+                    </p>
+
+                </div>
+
+                <div class="service-card">
+
+                    <div class="service-icon"><svg class="svg-icon"><use href="#icon-sprout"></use></svg></div>
+
+                    <h3 data-lang="service4_title">Самооценка</h3>
+
+                    <p data-lang="service4_text">
+                        Развитие уверенности,
+                        принятие себя
+                        и работа с внутренним критиком.
+                    </p>
+
+                </div>
+
+                <div class="service-card">
+
+                    <div class="service-icon"><svg class="svg-icon"><use href="#icon-path"></use></svg></div>
+
+                    <h3 data-lang="service5_title">Жизненные кризисы</h3>
+
+                    <p data-lang="service5_text">
+                        Поддержка в сложные периоды жизни,
+                        поиск новых смыслов
+                        и внутренних ресурсов.
+                    </p>
+
+                </div>
+
+                <div class="service-card">
+
+                    <div class="service-icon"><svg class="svg-icon"><use href="#icon-pulse"></use></svg></div>
+
+                    <h3 data-lang="service6_title">Стресс</h3>
+
+                    <p data-lang="service6_text">
+                        Освоение техник,
+                        которые помогают легче справляться
+                        с эмоциональными нагрузками.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= HOW IT WORKS ================= -->
+
+    <section class="steps">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span class="section-subtitle" data-lang="steps_subtitle">
+
+                    Консультация
+
+                </span>
+
+                <h2 data-lang="steps_title">
+
+                    Как проходит работа
+
+                </h2>
+
+            </div>
+
+            <div class="steps-grid">
+
+                <div class="step">
+
+                    <span>01</span>
+
+                    <h3 data-lang="step1_title">
+
+                        Знакомство
+
+                    </h3>
+
+                    <p data-lang="step1_text">
+
+                        Вы рассказываете,
+                        что вас беспокоит,
+                        а мы вместе определяем запрос.
+
+                    </p>
+
+                </div>
+
+                <div class="step">
+
+                    <span>02</span>
+
+                    <h3 data-lang="step2_title">
+
+                        Анализ ситуации
+
+                    </h3>
+
+                    <p data-lang="step2_text">
+
+                        Исследуем причины,
+                        эмоции
+                        и привычные модели поведения.
+
+                    </p>
+
+                </div>
+
+                <div class="step">
+
+                    <span>03</span>
+
+                    <h3 data-lang="step3_title">
+
+                        Работа
+
+                    </h3>
+
+                    <p data-lang="step3_text">
+
+                        Осваиваем новые способы
+                        справляться с трудностями
+                        и восстанавливать внутреннее равновесие.
+
+                    </p>
+
+                </div>
+
+                <div class="step">
+
+                    <span>04</span>
+
+                    <h3 data-lang="step4_title">
+
+                        Результат
+
+                    </h3>
+
+                    <p data-lang="step4_text">
+
+                        Вы начинаете лучше понимать себя,
+                        свои чувства
+                        и уверенно двигаться вперед.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= WHO IS IT FOR ================= -->
+
+    <section class="for-whom">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span class="section-subtitle" data-lang="for_subtitle">
+
+                    Для кого
+
+                </span>
+
+                <h2 data-lang="for_title">
+
+                    Консультации подойдут, если...
+
+                </h2>
+
+            </div>
+
+            <div class="for-grid">
+
+                <div class="for-card">
+                    <svg class="svg-icon"><use href="#icon-check"></use></svg>
+                    <span data-lang="for1">Вы постоянно испытываете тревогу.</span>
+                </div>
+
+                <div class="for-card">
+                    <svg class="svg-icon"><use href="#icon-check"></use></svg>
+                    <span data-lang="for2">Чувствуете эмоциональное истощение.</span>
+                </div>
+
+                <div class="for-card">
+                    <svg class="svg-icon"><use href="#icon-check"></use></svg>
+                    <span data-lang="for3">Потеряли мотивацию.</span>
+                </div>
+
+                <div class="for-card">
+                    <svg class="svg-icon"><use href="#icon-check"></use></svg>
+                    <span data-lang="for4">Часто переживаете из-за будущего.</span>
+                </div>
+
+                <div class="for-card">
+                    <svg class="svg-icon"><use href="#icon-check"></use></svg>
+                    <span data-lang="for5">Испытываете стресс на работе или учебе.</span>
+                </div>
+
+                <div class="for-card">
+                    <svg class="svg-icon"><use href="#icon-check"></use></svg>
+                    <span data-lang="for6">Хотите лучше понимать себя.</span>
+                </div>
+
+                <div class="for-card">
+                    <svg class="svg-icon"><use href="#icon-check"></use></svg>
+                    <span data-lang="for7">Переживаете жизненный кризис.</span>
+                </div>
+
+                <div class="for-card">
+                    <svg class="svg-icon"><use href="#icon-check"></use></svg>
+                    <span data-lang="for8">Хотите изменить качество своей жизни.</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= QUOTE ================= -->
+
+    <section class="quote">
+
+        <div class="container">
+
+            <blockquote data-lang="quote">
+
+                «Первый шаг к изменениям —
+                это позволить себе попросить о помощи.»
+
+            </blockquote>
+
+            <p data-lang="quote_author">
+
+                — Ленара
+
+            </p>
+
+        </div>
+
+    </section>
+        <!-- ================= REVIEWS ================= -->
+
+    <section class="reviews" id="reviews">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span class="section-subtitle" data-lang="reviews_subtitle">
+                    Отзывы
+                </span>
+
+                <h2 data-lang="reviews_title">
+                    Что говорят мои клиенты
+                </h2>
+
+                <p data-lang="reviews_text">
+                    Каждый путь уникален. Эти отзывы опубликованы с согласия клиентов
+                    (или могут быть заменены вашими настоящими отзывами).
+                </p>
+
+            </div>
+
+            <div class="reviews-grid">
+
+                <div class="review-card">
+
+                    <div class="stars">
+                        <svg class="svg-icon"><use href="#icon-star"></use></svg>
+<svg class="svg-icon"><use href="#icon-star"></use></svg>
+<svg class="svg-icon"><use href="#icon-star"></use></svg>
+<svg class="svg-icon"><use href="#icon-star"></use></svg>
+<svg class="svg-icon"><use href="#icon-star"></use></svg>
+                    </div>
+
+                    <p data-lang="review1">
+
+                        После нескольких консультаций я стала спокойнее,
+                        перестала постоянно тревожиться и начала лучше понимать себя.
+                        Спасибо за поддержку и внимание.
+
+                    </p>
+
+                    <h4 data-lang="review1_author">
+                        — Алина, 26 лет
+                    </h4>
+
+                </div>
+
+                <div class="review-card">
+
+                    <div class="stars">
+                        <svg class="svg-icon"><use href="#icon-star"></use></svg>
+<svg class="svg-icon"><use href="#icon-star"></use></svg>
+<svg class="svg-icon"><use href="#icon-star"></use></svg>
+<svg class="svg-icon"><use href="#icon-star"></use></svg>
+<svg class="svg-icon"><use href="#icon-star"></use></svg>
+                    </div>
+
+                    <p data-lang="review2">
+
+                        Очень комфортная атмосфера.
+                        Никогда не чувствовала осуждения.
+                        Каждая встреча помогала взглянуть на ситуацию иначе.
+
+                    </p>
+
+                    <h4 data-lang="review2_author">
+                        — Мария, 31 год
+                    </h4>
+
+                </div>
+
+                <div class="review-card">
+
+                    <div class="stars">
+                        <svg class="svg-icon"><use href="#icon-star"></use></svg>
+<svg class="svg-icon"><use href="#icon-star"></use></svg>
+<svg class="svg-icon"><use href="#icon-star"></use></svg>
+<svg class="svg-icon"><use href="#icon-star"></use></svg>
+<svg class="svg-icon"><use href="#icon-star"></use></svg>
+                    </div>
+
+                    <p data-lang="review3">
+
+                        Благодаря консультациям смогла выйти
+                        из эмоционального выгорания
+                        и снова почувствовать интерес к жизни.
+
+                    </p>
+
+                    <h4 data-lang="review3_author">
+                        — Екатерина, 29 лет
+                    </h4>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FAQ ================= -->
+
+    <section class="faq">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span class="section-subtitle" data-lang="faq_subtitle">
+                    FAQ
+                </span>
+
+                <h2 data-lang="faq_title">
+                    Часто задаваемые вопросы
+                </h2>
+
+            </div>
+
+            <div class="faq-box">
+
+                <details>
+
+                    <summary data-lang="faq1_q">
+                        Сколько длится консультация?
+                    </summary>
+
+                    <p data-lang="faq1_a">
+
+                        Обычно консультация длится
+                        50–60 минут.
+
+                    </p>
+
+                </details>
+
+                <details>
+
+                    <summary data-lang="faq2_q">
+                        Консультация проходит онлайн?
+                    </summary>
+
+                    <p data-lang="faq2_a">
+
+                        Да.
+                        Онлайн-встречи проходят
+                        в удобном для вас формате.
+
+                    </p>
+
+                </details>
+
+                <details>
+
+                    <summary data-lang="faq3_q">
+                        Все ли остается конфиденциальным?
+                    </summary>
+
+                    <p data-lang="faq3_a">
+
+                        Да.
+                        Все консультации полностью конфиденциальны.
+
+                    </p>
+
+                </details>
+
+                <details>
+
+                    <summary data-lang="faq4_q">
+                        Сколько консультаций понадобится?
+                    </summary>
+
+                    <p data-lang="faq4_a">
+
+                        Всё зависит от вашего запроса.
+                        Иногда достаточно нескольких встреч,
+                        иногда требуется более длительная работа.
+
+                    </p>
+
+                </details>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= COLOR TEST ================= -->
+
+    <section class="color-test" id="test">
+
+    <canvas id="particles-bg" class="particles-bg"></canvas>
+
+    <div class="container">
+        
+            <div class="section-title">
+
+                <span class="section-subtitle">
+
+                    Мини-тест
+
+                </span>
+
+                <h2>
+
+                    Ваш любимый цвет
+
+                </h2>
+
+                <p>
+
+                    Этот тест создан исключительно
+                    для развлечения
+                    и самопознания.
+
+                    Он не является
+                    психологической диагностикой.
+
+                </p>
+
+            </div>
+
+            <div class="colors">
+
+                <button class="color-btn red" data-color="red"></button>
+
+                <button class="color-btn blue" data-color="blue"></button>
+
+                <button class="color-btn green" data-color="green"></button>
+
+                <button class="color-btn yellow" data-color="yellow"></button>
+
+                <button class="color-btn purple" data-color="purple"></button>
+
+                <button class="color-btn black" data-color="black"></button>
+
+                <button class="color-btn white" data-color="white"></button>
+
+                <button class="color-btn orange" data-color="orange"></button>
+
+                <button class="color-btn pink" data-color="pink"></button>
+
+                <button class="color-btn brown" data-color="brown"></button>
+
+            </div>
+
+            <div id="color-result">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= MOOD TEST ================= -->
+
+    <section class="mood-test">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span class="section-subtitle">
+
+                    Сегодня
+
+                </span>
+
+                <h2>
+
+                    Как вы себя чувствуете?
+
+                </h2>
+
+                <p>
+
+                    Выберите состояние,
+                    которое сейчас ближе всего.
+
+                </p>
+
+            </div>
+
+            <div class="mood-buttons">
+
+                <button class="mood" data-mood="happy">
+                    <svg class="svg-icon"><use href="#icon-mood-calm"></use></svg> Спокойно
+                </button>
+
+                <button class="mood" data-mood="stress">
+                    <svg class="svg-icon"><use href="#icon-mood-anxious"></use></svg> Тревожно
+                </button>
+
+                <button class="mood" data-mood="burnout">
+                    <svg class="svg-icon"><use href="#icon-mood-tired"></use></svg> Устал(а)
+                </button>
+
+                <button class="mood" data-mood="sad">
+                    <svg class="svg-icon"><use href="#icon-mood-sad"></use></svg> Грустно
+                </button>
+
+                <button class="mood" data-mood="angry">
+                    <svg class="svg-icon"><use href="#icon-mood-angry"></use></svg> Раздражение
+                </button>
+
+            </div>
+
+            <div id="mood-result">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+
+    <section class="contact" id="contact">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span class="section-subtitle" data-lang="contact_subtitle">
+
+                    Запись
+
+                </span>
+
+                <h2 data-lang="contact_title">
+
+                    Записаться на консультацию
+
+                </h2>
+
+                <p data-lang="contact_text">
+
+                    Оставьте заявку,
+                    и я свяжусь с вами
+                    в ближайшее время.
+
+                </p>
+
+            </div>            <div class="contact-wrapper">
+
+                <!-- Левая часть -->
+
+                <div class="contact-info">
+
+                    <h3 data-lang="contact_info_title">
+                        Свяжитесь со мной
+                    </h3>
+
+                    <p data-lang="contact_info_text">
+                        Если у вас появились вопросы
+                        или вы хотите записаться
+                        на консультацию —
+                        заполните форму
+                        или воспользуйтесь удобным способом связи.
+                    </p>
+
+                    <div class="contact-item">
+
+                        <span><svg class="svg-icon"><use href="#icon-send"></use></svg></span>
+
+                        <a href="https://t.me/username" target="_blank">
+                            Telegram
+                        </a>
+
+                    </div>
+
+                    <div class="contact-item">
+
+                        <span><svg class="svg-icon"><use href="#icon-phone"></use></svg></span>
+
+                        <a href="https://wa.me/998901234567" target="_blank">
+                            WhatsApp
+                        </a>
+
+                    </div>
+
+                    <div class="contact-item">
+
+                        <span><svg class="svg-icon"><use href="#icon-mail"></use></svg></span>
+
+                        <p>
+                            lenara@example.com
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Правая часть -->
+
+                <form id="contactForm">
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Ваше имя"
+                        data-placeholder="input_name"
+                        required>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="+998"
+                        data-placeholder="input_phone"
+                        required>
+
+                    <textarea
+                        id="message"
+                        placeholder="Расскажите немного о вашем запросе..."
+                        data-placeholder="input_message"
+                        rows="6"
+                        required></textarea>
+
+                    <button type="submit" data-lang="send_btn">
+
+                        Отправить заявку
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= BACK TO TOP ================= -->
+
+    <button id="topBtn" aria-label="Наверх">
+
+        <svg class="svg-icon"><use href="#icon-arrow-up"></use></svg>
+
+    </button>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="container footer-container">
+
+            <div>
+
+                <h3>
+
+                    Lenara Wellness
+
+                </h3>
+
+                <p data-lang="footer_about">
+
+                    Психологические консультации
+                    онлайн.
+
+                </p>
+
+            </div>
+
+            <div>
+
+                <h4 data-lang="footer_nav">
+
+                    Навигация
+
+                </h4>
+
+                <ul>
+
+                    <li>
+                        <a href="#about">
+                            Обо мне
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#services">
+                            Направления
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#reviews">
+                            Отзывы
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#contact">
+                            Контакты
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div>
+
+                <h4 data-lang="footer_contacts">
+
+                    Контакты
+
+                </h4>
+
+                <p>
+
+                    Telegram
+
+                </p>
+
+                <p>
+
+                    WhatsApp
+
+                </p>
+
+                <p>
+
+                    Ташкент
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="copyright" data-lang="footer_copy">
+
+            © 2026 Lenara Wellness.
+            Все права защищены.
+
+        </div>
+
+    </footer>
+    <script src="particles.js"></script>
+
+    <script src="translations.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
